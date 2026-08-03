@@ -38,6 +38,13 @@
                 помогают сохранить спокойствие и принимать правильные решения под давлением времени.
                 После занятия вы получите сертификат и памятку по алгоритмам первой помощи.
             </div>
+            <div class="hero-cta">
+                <button type="button" class="btn btn-register">Записаться на курс</button>
+                <span class="hero-cta-price">Курс от 4 900 ₽</span>
+            </div>
+            <p class="hero-trust">
+                Инструкторы курса лично провели более 1 200 обучений и 8 000+ выездов скорой помощи.
+            </p>
         </div>
     </header>
 
@@ -80,7 +87,7 @@
                     теорию, демонстрацию инструктора и практику участников.
                 </p>
                 <div class="program-list">
-                    <article class="program-module">
+                    <article class="program-module is-open">
                         <h3>10:00 – 11:00 · Оценка обстановки и безопасность</h3>
                         <p>
                             Первый час посвящён тому, как не бросаться помогать вслепую и не попасть
@@ -210,6 +217,13 @@
             </div>
         </section>
 
+        <section class="mid-cta">
+            <div class="container mid-cta-content">
+                <p>Уже знаете, что хотите на курс?</p>
+                <button type="button" class="btn btn-register">Записаться на курс</button>
+            </div>
+        </section>
+
         <section class="section legal-section">
             <div class="container">
                 <h2 class="section-title">Юридические аспекты</h2>
@@ -305,6 +319,7 @@
                         <button type="button" class="btn btn-register">Записаться</button>
                     </article>
                     <article class="pricing-card featured">
+                        <span class="pricing-badge">Рекомендуем</span>
                         <h3>Расширенный</h3>
                         <div class="price">7 900 ₽</div>
                         <ul class="pricing-list">
@@ -335,24 +350,38 @@
                     <p class="section-lead">
                         Оставьте заявку, и мы свяжемся с вами, чтобы подтвердить место и ответить на вопросы.
                     </p>
+                    <p class="registration-legal-note">
+                        Помогать не страшно и с юридической стороны: в России действует принцип
+                        добросовестного помощника — если вы действуете в разумных пределах, закон на
+                        вашей стороне.
+                    </p>
                     <form class="form-grid" id="registration-form" action="api/submit.php" method="post">
-                        <label>
-                            Имя
-                            <input type="text" name="name" required autocomplete="name">
-                        </label>
-                        <label>
-                            Телефон
-                            <input type="tel" name="phone" required autocomplete="tel">
-                        </label>
+                        <div class="form-row">
+                            <label>
+                                Имя
+                                <input type="text" name="name" required autocomplete="name">
+                            </label>
+                            <div class="phone-field">
+                                <label>
+                                    Телефон
+                                    <input type="tel" name="phone" required autocomplete="tel" aria-describedby="phone-hint">
+                                </label>
+                                <span class="field-hint" id="phone-hint">Нужен, чтобы быстро подтвердить место — группы небольшие и заполняются заранее.</span>
+                            </div>
+                        </div>
                         <label>
                             E-mail
                             <input type="email" name="email" required autocomplete="email">
                         </label>
                         <label>
                             Цель прохождения курса
-                            <textarea name="purpose" required></textarea>
+                            <textarea name="purpose" required placeholder="Например: хочу увереннее действовать в быту / для работы / для семьи"></textarea>
                         </label>
-                        <button type="submit" class="btn">Отправить заявку</button>
+                        <button type="submit" class="btn">Записаться на курс 15 августа</button>
+                        <p class="form-privacy">
+                            Ваши данные нужны только для связи по этому курсу — мы не передаём их
+                            третьим лицам и не присылаем рассылок.
+                        </p>
                     </form>
                     <p class="form-message" id="form-message" aria-live="polite"></p>
                 </div>

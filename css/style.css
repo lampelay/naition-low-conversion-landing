@@ -122,6 +122,26 @@ img {
     color: var(--heading);
 }
 
+.hero-cta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 32px;
+}
+
+.hero-cta-price {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--heading);
+}
+
+.hero-trust {
+    margin: 16px 0 0;
+    font-size: 0.95rem;
+    color: #6c757d;
+}
+
 .features-grid,
 .injury-grid,
 .instructors-grid,
@@ -183,6 +203,40 @@ img {
     border-left: 6px solid var(--blue);
 }
 
+.program-module h3 {
+    position: relative;
+    padding-right: 28px;
+}
+
+.program-module h3::after {
+    content: '+';
+    position: absolute;
+    right: 0;
+    top: 0;
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--heading);
+    transition: transform 0.2s ease;
+}
+
+.program-module.is-open h3::after {
+    content: '\2212';
+}
+
+.program-module p {
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    margin: 0;
+    transition: max-height 0.3s ease, opacity 0.2s ease, margin 0.3s ease;
+}
+
+.program-module.is-open p {
+    max-height: 600px;
+    opacity: 1;
+    margin-top: 16px;
+}
+
 .program-module:nth-child(2) { border-left-color: var(--mint); }
 .program-module:nth-child(3) { border-left-color: var(--pink); }
 .program-module:nth-child(4) { border-left-color: var(--peach); }
@@ -204,6 +258,31 @@ img {
 
 .injury-card:nth-child(even) {
     background: linear-gradient(180deg, #ffffff, #f7faf7);
+}
+
+.mid-cta {
+    padding: 40px 0;
+}
+
+.mid-cta-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    text-align: center;
+}
+
+.mid-cta-content p {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--heading);
+}
+
+.mid-cta-content .btn {
+    width: auto;
+    padding: 14px 32px;
 }
 
 .legal-section {
@@ -292,6 +371,19 @@ img {
 .pricing-card.featured {
     border: 2px solid var(--blue);
     transform: scale(1.02);
+    position: relative;
+}
+
+.pricing-badge {
+    align-self: flex-start;
+    padding: 4px 14px;
+    border-radius: 999px;
+    background: var(--blue);
+    color: var(--heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
 }
 
 .price {
@@ -349,6 +441,14 @@ img {
     box-shadow: var(--shadow);
 }
 
+.registration-legal-note {
+    margin: -20px 0 32px;
+    padding: 16px 20px;
+    border-radius: 14px;
+    background: var(--bg-soft);
+    font-size: 0.92rem;
+}
+
 .form-grid {
     display: grid;
     gap: 18px;
@@ -359,6 +459,13 @@ img {
     gap: 8px;
     font-weight: 600;
     color: var(--heading);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 18px;
 }
 
 .form-grid input,
@@ -374,6 +481,31 @@ img {
 .form-grid textarea {
     min-height: 140px;
     resize: vertical;
+}
+
+.phone-field {
+    display: grid;
+    gap: 8px;
+}
+
+.field-hint {
+    display: block;
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.form-privacy {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #6c757d;
+}
+
+@media (max-width: 600px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
 }
 
 .form-message {
