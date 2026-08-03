@@ -14,6 +14,15 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    document.querySelectorAll('.program-module h3').forEach((heading) => {
+        heading.addEventListener('click', () => {
+            const module = heading.closest('.program-module');
+            if (module) {
+                module.classList.toggle('is-open');
+            }
+        });
+    });
+
     if (!form) {
         return;
     }
